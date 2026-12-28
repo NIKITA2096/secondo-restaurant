@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SECONDO — Italian Restaurant</title>
+<meta name="description" content="SECONDO — ресторан современной итальянской кухни.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+  --cream: #f5f0e7;
+  --paper: #fffaf2;
+  --dark: #29231f;
+  --wine: #71372f;
+  --terracotta: #b65f43;
+  --olive: #74765a;
+  --muted: #82776c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+/* HEADER */
+
+.header {
+  padding: 24px 0;
+  background: var(--cream);
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: var(--terracotta);
+}
+
+.navigation {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.navigation a {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color .3s;
+}
+
+.navigation a:hover {
+  color: var(--terracotta);
+}
+
+.header-button {
+  padding: 13px 22px;
+  border: 1px solid var(--wine);
+  color: var(--wine);
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.header-button:hover {
+  background: var(--wine);
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(90deg, rgba(28,20,16,.82), rgba(28,20,16,.15)),
+    url("https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=2000&q=90") center/cover;
+  color: white;
+}
+
+.hero-content {
+  max-width: 750px;
+  padding: 100px 0;
+}
+
+.hero-label {
+  color: #e6b995;
+  font-size: 12px;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(55px, 8vw, 105px);
+  line-height: 1.02;
+  font-weight: 400;
+  margin-bottom: 28px;
+}
+
+.hero h1 span {
+  color: #e6b995;
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 480px;
+  color: #eee5da;
+  font-size: 16px;
+  line-height: 1.9;
+  margin-bottom: 38px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 18px 30px;
+  background: var(--terracotta);
+  color: white;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: .3s;
+}
+
+.hero-button:hover {
+  background: var(--wine);
+  transform: translateY(-3px);
+}
+
+.hero-note {
+  margin-top: 55px;
+  color: #e5d7c8;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container header-content">
+
+    <a href="#home" class="logo">SECON<span>DO</span></a>
+
+    <nav class="navigation">
+      <a href="#about">О ресторане</a>
+      <a href="#menu">Меню</a>
+      <a href="#chef">Шеф-повар</a>
+      <a href="#gallery">Галерея</a>
+    </nav>
+
+    <a href="#contacts" class="header-button">Забронировать</a>
+
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container">
+
+    <div class="hero-content">
+
+      <p class="hero-label">CUCINA ITALIANA · DAL 2018</p>
+
+      <h1>
+        Вкус Италии.<br>
+        <span>Искусство жить.</span>
+      </h1>
+
+      <p class="hero-description">
+        Место, где традиции итальянской кухни
+        встречаются с современной гастрономией.
+        Откройте для себя атмосферу настоящей Италии.
+      </p>
+
+      <a href="#menu" class="hero-button">
+        ОТКРЫТЬ МЕНЮ
+      </a>
+
+      <p class="hero-note">
+        FIRENZE · ROMA · MILANO · SECONDO
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="container about-layout">
+
+    <div class="about-text">
+      <p class="eyebrow">LA NOSTRA STORIA</p>
+
+      <h2>
+        Италия начинается<br>
+        <em>с одного стола.</em>
+      </h2>
+
+      <p>
+        SECONDO — это больше, чем ресторан.
+        Это пространство для долгих разговоров,
+        красивых вечеров и настоящего вкуса.
+      </p>
+
+      <p>
+        Мы вдохновляемся семейными тратториями
+        Италии, где каждое блюдо имеет свою историю,
+        а гостеприимство становится искусством.
+      </p>
+
+      <a href="#contacts" class="text-link">
+        СТАТЬ ЧАСТЬЮ НАШЕЙ ИСТОРИИ →
+      </a>
+    </div>
+
+    <div class="about-image">
+      <img
+        src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1100&q=85"
+        alt="Атмосфера итальянского ресторана">
+      <span>UNA TAVOLA, MILLE STORIE</span>
+    </div>
+
+  </div>
+</section>
+<section id="menu" class="menu-section">
+
+  <div class="container">
+
+    <div class="menu-heading">
+      <div>
+        <p class="eyebrow">IL NOSTRO MENU</p>
+        <h2>Вкус, который<br><em>остаётся в памяти.</em></h2>
+      </div>
+
+      <p class="menu-intro">
+        От классических итальянских рецептов
+        до авторских сочетаний нашего шеф-повара.
+        Каждое блюдо — маленькое путешествие.
+      </p>
+    </div>
+
+    <div class="menu-feature">
+      <div class="menu-feature-image">
+        <img
+          src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1200&q=85"
+          alt="Свежая итальянская паста">
+      </div>
+
+      <div class="menu-feature-text">
+        <p class="eyebrow">SCELTA DELLO CHEF</p>
+        <h3>Паста ручной работы</h3>
+        <p>
+          Свежая паста, сезонные продукты,
+          оливковое масло первого отжима
+          и традиции итальянских регионов.
+        </p>
+        <span>От 790 ₽</span>
+      </div>
+    </div>
+
+    <div class="menu-list">
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">ANTIPASTI</span>
+          <h3>Брускетта с томатами</h3>
+          <p>Хрустящий хлеб, спелые томаты, базилик и оливковое масло.</p>
+        </div>
+        <strong>490 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">PASTA</span>
+          <h3>Тальятелле Карбонара</h3>
+          <p>Паста ручной работы, гуанчале, сыр пекорино и яичный соус.</p>
+        </div>
+        <strong>790 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">PIZZA</span>
+          <h3>Маргарита</h3>
+          <p>Томатный соус, моцарелла, свежий базилик.</p>
+        </div>
+        <strong>690 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">RISOTTO</span>
+          <h3>Ризотто с грибами</h3>
+          <p>Рис арборио, лесные грибы, пармезан и сливочный соус.</p>
+        </div>
+        <strong>850 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">PASTA</span>
+          <h3>Лазанья Болоньезе</h3>
+          <p>Домашние листы пасты, мясной соус и нежный бешамель.</p>
+        </div>
+        <strong>920 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">SECONDI</span>
+          <h3>Курица по-милански</h3>
+          <p>Хрустящая панировка, лимон и свежий салат.</p>
+        </div>
+        <strong>890 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">DOLCI</span>
+          <h3>Тирамису</h3>
+          <p>Кофе, маскарпоне, какао и нежный бисквит.</p>
+        </div>
+        <strong>450 ₽</strong>
+      </div>
+
+      <div class="menu-item">
+        <div>
+          <span class="menu-category">DOLCI</span>
+          <h3>Панна-котта</h3>
+          <p>Сливочный десерт с ягодным соусом.</p>
+        </div>
+        <strong>420 ₽</strong>
+      </div>
+
+    </div>
+
+    <p class="menu-disclaimer">
+      DEMONSTRATION MENU · ЦЕНЫ УКАЗАНЫ ДЛЯ ПРИМЕРА
+    </p>
+
+  </div>
+</section>
+<section id="chef" class="chef-section">
+
+  <div class="container chef-layout">
+
+    <div class="chef-photo">
+      <img
+        src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=1100&q=85"
+        alt="Шеф-повар ресторана">
+      <span>MARCO ROSSINI · EXECUTIVE CHEF</span>
+    </div>
+
+    <div class="chef-text">
+      <p class="eyebrow">LE MANI DELLO CHEF</p>
+
+      <h2>
+        За каждым блюдом<br>
+        стоит <em>своя история.</em>
+      </h2>
+
+      <p>
+        Марко Россини — шеф-повар SECONDO.
+        Его кухня объединяет уважение к итальянским
+        традициям и смелость современных вкусов.
+      </p>
+
+      <p>
+        Он верит, что настоящее мастерство
+        проявляется в деталях: качестве продуктов,
+        точности приготовления и гармонии вкусов.
+      </p>
+
+      <div class="chef-signature">
+        Marco Rossini
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="gallery" class="gallery-section">
+
+  <div class="container">
+
+    <div class="gallery-heading">
+      <p class="eyebrow">DENTRO SECONDO</p>
+      <h2>Атмосфера <em>наших вечеров.</em></h2>
+      <p>
+        Тёплый свет, итальянская кухня и моменты,
+        которые хочется разделить с близкими.
+      </p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-large">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+          alt="Интерьер ресторана">
+        <span>IL NOSTRO SPAZIO</span>
+      </div>
+
+      <div class="gallery-small">
+        <img
+          src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=85"
+          alt="Итальянская паста">
+        <span>FATTO CON AMORE</span>
+      </div>
+
+      <div class="gallery-small">
+        <img
+          src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85"
+          alt="Итальянская пицца">
+        <span>IL GUSTO D'ITALIA</span>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<section id="contacts" class="contacts-section">
+
+  <div class="container">
+
+    <p class="eyebrow">VI ASPETTIAMO</p>
+
+    <h2>
+      Ваш следующий<br>
+      <em>итальянский вечер.</em>
+    </h2>
+
+    <div class="contacts-layout">
+
+      <div class="contacts-info">
+
+        <div class="contact-item">
+          <span>INDIRIZZO</span>
+          <h3>Москва, Большая Никитская, 22</h3>
+        </div>
+
+        <div class="contact-item">
+          <span>ORARI DI APERTURA</span>
+          <h3>Ежедневно · 12:00–23:00</h3>
+        </div>
+
+        <div class="contact-item">
+          <span>TELEFONO</span>
+          <h3>+7 (495) 000-00-00</h3>
+        </div>
+
+        <div class="contact-item">
+          <span>PRENOTAZIONE</span>
+          <h3>Бронирование столиков</h3>
+        </div>
+
+      </div>
+
+      <div class="booking-card">
+
+        <p class="eyebrow">UN MOMENTO SPECIALE</p>
+
+        <h3>Столик уже ждёт вас.</h3>
+
+        <p>
+          Выберите удобное время и напишите нам,
+          чтобы обсудить бронирование.
+        </p>
+
+        <a
+          href="mailto:novadigital.studio@yandex.com?subject=Бронирование%20SECONDO"
+          class="booking-button">
+          ЗАБРОНИРОВАТЬ СТОЛИК
+        </a>
+
+        <span>CI VEDIAMO PRESTO!</span>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-content">
+
+    <a href="#home" class="logo">SECON<span>DO</span></a>
+
+    <p>IL GUSTO DELLA VITA · ITALIAN RESTAURANT</p>
+
+    <span>DEMO PROJECT BY NOVA DIGITAL · 2026</span>
+
+  </div>
+</footer>
+
+<style>
+
+/* ABOUT */
+
+.about {
+  padding: 120px 0;
+  background: var(--paper);
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 90px;
+  align-items: center;
+}
+
+.eyebrow {
+  color: var(--terracotta);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.about h2,
+.menu-heading h2,
+.chef-text h2,
+.gallery-heading h2,
+.contacts-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.15;
+  font-weight: 400;
+  margin: 22px 0;
+}
+
+.about h2 em,
+.menu-heading h2 em,
+.chef-text h2 em,
+.gallery-heading h2 em,
+.contacts-section h2 em {
+  color: var(--terracotta);
+}
+
+.about-text > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 20px;
+  max-width: 490px;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: var(--wine);
+  font-size: 12px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid var(--terracotta);
+  padding-bottom: 8px;
+}
+
+.about-image {
+  position: relative;
+}
+
+.about-image img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+}
+
+.about-image span {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* MENU */
+
+.menu-section {
+  padding: 120px 0;
+  background: var(--cream);
+}
+
+.menu-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 40px;
+  margin-bottom: 55px;
+}
+
+.menu-intro {
+  max-width: 380px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.menu-feature {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  background: var(--wine);
+  color: white;
+  margin-bottom: 60px;
+}
+
+.menu-feature-image img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.menu-feature-text {
+  padding: 55px;
+  align-self: center;
+}
+
+.menu-feature-text h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 400;
+  margin: 20px 0;
+}
+
+.menu-feature-text p:not(.eyebrow) {
+  color: #eadbd1;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.menu-feature-text span {
+  color: #e6b995;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.menu-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 55px;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 25px 0;
+  border-bottom: 1px solid #d9cfc1;
+}
+
+.menu-category {
+  color: var(--terracotta);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.menu-item h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 500;
+  margin: 9px 0;
+}
+
+.menu-item p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  max-width: 300px;
+}
+
+.menu-item strong {
+  white-space: nowrap;
+  color: var(--wine);
+  font-size: 15px;
+}
+
+.menu-disclaimer {
+  text-align: center;
+  margin-top: 45px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+/* CHEF */
+
+.chef-section {
+  padding: 120px 0;
+  background: var(--paper);
+}
+
+.chef-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 85px;
+  align-items: center;
+}
+
+.chef-photo {
+  position: relative;
+}
+
+.chef-photo img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+.chef-photo span {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.chef-text > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.chef-signature {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 32px;
+  color: var(--terracotta);
+  margin-top: 35px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+  padding: 120px 0;
+  background: #e9e0d3;
+}
+
+.gallery-heading {
+  max-width: 650px;
+  margin-bottom: 55px;
+}
+
+.gallery-heading > p:last-child {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  grid-template-rows: 260px 260px;
+  gap: 18px;
+}
+
+.gallery-large {
+  grid-row: span 2;
+}
+
+.gallery-grid > div {
+  position: relative;
+  overflow: hidden;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s;
+}
+
+.gallery-grid > div:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-grid span {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-shadow: 0 1px 5px #000;
+}
+
+/* CONTACTS */
+
+.contacts-section {
+  padding: 120px 0;
+  background: var(--wine);
+  color: var(--paper);
+}
+
+.contacts-section .eyebrow {
+  color: #e6b995;
+}
+
+.contacts-section h2 em {
+  color: #e6b995;
+}
+
+.contacts-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-top: 55px;
+}
+
+.contact-item {
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.contact-item span {
+  color: #e6b995;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.contact-item h3 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 12px;
+}
+
+.booking-card {
+  background: var(--paper);
+  color: var(--dark);
+  padding: 45px;
+  align-self: center;
+}
+
+.booking-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin: 22px 0;
+}
+
+.booking-card > p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.booking-button {
+  display: inline-block;
+  padding: 17px 24px;
+  background: var(--terracotta);
+  color: white;
+  font-size: 11px;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.booking-button:hover {
+  background: var(--wine);
+  transform: translateY(-3px);
+}
+
+.booking-card > span {
+  display: block;
+  margin-top: 25px;
+  color: var(--olive);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+/* FOOTER */
+
+.footer {
+  padding: 35px 0;
+  background: var(--dark);
+  color: var(--paper);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer-content p,
+.footer-content > span {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #b7aaa0;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+  .navigation {
+    gap: 13px;
+  }
+
+  .navigation a {
+    font-size: 10px;
+  }
+
+  .about-layout,
+  .chef-layout {
+    gap: 40px;
+  }
+
+  .menu-feature-text {
+    padding: 30px;
+  }
+
+  .contacts-layout {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 650px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .header-content {
+    flex-wrap: wrap;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    overflow-x: auto;
+  }
+
+  .header-button {
+    padding: 11px 13px;
+    font-size: 10px;
+  }
+
+  .hero {
+    min-height: 620px;
+  }
+
+  .hero-content {
+    padding: 75px 0;
+  }
+
+  .hero h1 {
+    font-size: 55px;
+  }
+
+  .about,
+  .menu-section,
+  .chef-section,
+  .gallery-section,
+  .contacts-section {
+    padding: 75px 0;
+  }
+
+  .about-layout,
+  .chef-layout,
+  .menu-feature,
+  .contacts-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about-image img {
+    height: 380px;
+  }
+
+  .menu-heading {
+    display: block;
+  }
+
+  .menu-intro {
+    margin-top: 20px;
+  }
+
+  .menu-feature-image img {
+    height: 260px;
+  }
+
+  .menu-feature-text {
+    padding: 30px;
+  }
+
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
+
+  .chef-photo img {
+    height: 420px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 250px 180px;
+  }
+
+  .gallery-large {
+    grid-column: span 2;
+    grid-row: auto;
+  }
+
+  .booking-card {
+    padding: 30px 22px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .logo {
+    font-size: 26px;
+  }
+
+  .navigation a {
+    font-size: 9px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 260px 220px 220px;
+  }
+
+  .gallery-large {
+    grid-column: auto;
+  }
+
+}
+
+</style>
+
+</body>
+</html>
